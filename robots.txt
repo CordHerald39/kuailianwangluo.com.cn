@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /*?aff=
+
+Sitemap: https://kuailianwangluo.com.cn/sitemap.xml
